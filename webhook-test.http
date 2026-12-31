@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/webhooks/stripe
+Content-Type: application/json
+X-Signature: YOUR_GENERATED_HMAC_SIGNATURE
+
+{
+  "provider": "stripe",
+  "eventId": "evt_final_001",
+  "eventType": "payment.success",
+  "paymentId": "pay_final_001",
+  "eventCreatedAt": "2026-12-31T16:00:00+05:30",
+  "idempotencyKey": "idem_final_001",
+  "payload": "{\"paymentId\":\"pay_final_001\",\"status\":\"success\"}"
+}
